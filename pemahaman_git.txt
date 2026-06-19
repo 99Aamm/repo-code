@@ -1,2 +1,3 @@
 ini adalah file yang berisikan tulisan untuk mengetes pemahaman aku tentang command dasar git
 sebagai tambahan pemahamana aku terhadap git tadi aku coba meminta bantuan teman baik (AI) untuk memberitahu bagaiaman untuk mengecek remote apa aja yang sudah terhubung pada git dan bagaimana untuk menghapus remote yang sudah tidak diperlukan, untuk melakukannya aku diarahkan penggunaan git remote -v ataua --verbose untuk mengetahui detail remote yang ada dan git remote remove <name> untuk menghapus remote
+tambahan baris ke
